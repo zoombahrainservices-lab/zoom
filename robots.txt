@@ -1,24 +1,27 @@
 User-agent: *
 Allow: /
 
-# Sitemap
-Sitemap: https://zoombahrain.com/sitemap.xml
+# High priority pages for crawling
+Allow: /warehouse-in-sitra/
+Allow: /warehouse.html
+Allow: /contact.html
+Allow: /services.html
 
-# Crawl-delay for respectful crawling
-Crawl-delay: 1
-
-# Disallow admin and private areas
+# Block access to sensitive files
 Disallow: /admin/
 Disallow: /private/
-Disallow: /temp/
-Disallow: /cgi-bin/
-Disallow: /*.pdf$
-Disallow: /*.doc$
-Disallow: /*.docx$
+Disallow: /*.log$
+Disallow: /*.bak$
+Disallow: /*.tmp$
 
-# Allow important pages
-Allow: /services/
-Allow: /warehouse.html
-Allow: /contact-1/
-Allow: /activities-news/
-Allow: /taekwondo.html
+# Allow access to CSS and JS files
+Allow: /styles.css
+Allow: /js/
+Allow: /css/
+Allow: /images/
+
+# Sitemap location
+Sitemap: https://zoombahrain.com/sitemap.xml
+
+# Crawl delay (optional - adjust based on server capacity)
+Crawl-delay: 1
